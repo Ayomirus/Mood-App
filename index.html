@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101b1a">
+  <meta name="description" content="Odyssey — a 3D open-world adventure. Explore a wild frontier, discover ancient ruins and collect lost relics.">
+  <title>ODYSSEY — Open World Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <div id="scene" aria-label="3D game world"></div>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Odyssey home"><span class="brand-mark">O</span><span>ODYSSEY<small>THE WILD FRONTIER</small></span></a>
+      <div class="top-actions"><span class="status"><i></i> WORLD ACTIVE</span><button id="sound-btn" class="icon-btn" aria-label="Toggle sound">♫</button><button id="pause-btn" class="icon-btn" aria-label="Pause game">Ⅱ</button></div>
+    </header>
+    <section class="hud">
+      <div class="quest-card glass"><div class="eyebrow">CURRENT OBJECTIVE</div><div class="quest-title">Echoes of the Past</div><p>Find the ancient sanctuary and recover the lost relics.</p><div class="quest-progress"><span id="quest-count">0 / 5 relics</span><div><i id="quest-bar"></i></div></div></div>
+      <div class="stats glass"><div><span>HEALTH</span><b><i class="heart">♥</i> <strong id="health">100</strong></b><div class="meter"><i id="health-bar"></i></div></div><div><span>STAMINA</span><b>⚡ <strong id="stamina">100</strong></b><div class="meter stamina"><i id="stamina-bar"></i></div></div></div>
+    </section>
+    <div class="location glass"><span class="pin">⌖</span><div><small>YOU ARE EXPLORING</small><b id="location-name">THE EMERALD WILDS</b></div></div>
+    <div class="crosshair"><i></i><i></i></div>
+    <div id="message" class="message glass">Explore the wilds. Your story begins here.</div>
+    <section class="bottom-ui">
+      <div class="controls-hint glass"><b>W A S D</b> MOVE <span>·</span> <b>SHIFT</b> SPRINT <span>·</span> <b>SPACE</b> JUMP <span>·</span> <b>E</b> INTERACT</div>
+      <div class="mobile-controls"><div id="joystick" class="joystick"><div id="stick" class="stick"></div></div><div class="mobile-actions"><button id="jump-btn">↑<small>JUMP</small></button><button id="run-btn">»<small>RUN</small></button><button id="interact-btn">E<small>ACT</small></button></div></div>
+    </section>
+    <section id="overlay" class="overlay">
+      <div class="menu-panel glass"><div class="menu-symbol">O</div><div class="eyebrow">A WORLD WAITING TO BE FOUND</div><h1>ODYSSEY</h1><p class="subtitle">Every horizon holds a secret.</p><p class="intro">Step into an untamed frontier of ancient ruins, forgotten relics and wild landscapes. Your adventure starts now.</p><button id="start-btn" class="primary-btn">BEGIN YOUR JOURNEY <span>→</span></button><div class="menu-foot">3D EXPLORATION · OPEN WORLD · YOUR ADVENTURE</div></div>
+    </section>
+    <div id="pause-overlay" class="overlay hidden"><div class="menu-panel glass compact"><div class="eyebrow">TAKE A BREATH</div><h2>PAUSED</h2><button id="resume-btn" class="primary-btn">RESUME EXPLORING →</button></div></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
