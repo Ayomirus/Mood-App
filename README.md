@@ -17,8 +17,8 @@ Serve this folder with a local web server (for example, VS Code Live Server or `
 - **Mobile:** Left joystick to move, drag the world to look, and use the on-screen buttons
 
 ## Current build
-- Procedural rolling terrain, forest, lake, rocks and distant mountain ranges
-- Frontier camp with cabin, glowing windows and animated campfire
+- Procedural rolling terrain, forest, lake, rocks, distant mountain ranges and a hidden crystal cavern
+- Frontier camp with cabin, glowing windows, animated campfire and a rest point that restores health and stamina
 - Roaming deer wildlife
 - Third-person explorer avatar with basic movement animation
 - Keyboard and mobile touch controls, sprinting, stamina and jumping
