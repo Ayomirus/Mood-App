@@ -2,14 +2,11 @@
 
 A mobile-friendly 3D open-world adventure prototype built with Three.js and vanilla JavaScript.
 
+## Play online
+The repository includes a GitHub Actions workflow that publishes the site to GitHub Pages whenever changes are pushed to `main`. Once the Pages deployment succeeds, the live URL appears in the workflow run and repository **Settings → Pages**.
+
 ## Play locally
 Serve this folder with a local web server (for example, VS Code Live Server or `python -m http.server`) and open the served URL. JavaScript modules do not run reliably from a direct `file://` URL.
-
-## Publish with GitHub Pages
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then Save.
-4. Open the published URL shown by GitHub Pages after deployment finishes.
 
 ## Controls
 - **WASD / arrow keys:** Move
@@ -17,13 +14,17 @@ Serve this folder with a local web server (for example, VS Code Live Server or `
 - **Space:** Jump
 - **E:** Interact with nearby relics
 - **Mouse:** Look around (desktop; click the world to capture the pointer)
-- **Mobile:** Left joystick to move, drag the world to look, and use the on-screen buttons.
+- **Mobile:** Left joystick to move, drag the world to look, and use the on-screen buttons
 
-## Current prototype
-- Procedurally shaped terrain, forest, lake, rocks and an ancient sanctuary
-- Third-person-follow camera with keyboard and mobile touch controls
-- Sprinting, stamina, jumping and exploration HUD
-- Five collectible ancient relics and quest progress
+## Current build
+- Procedural rolling terrain, forest, lake, rocks and distant mountain ranges
+- Frontier camp with cabin, glowing windows and animated campfire
+- Roaming deer wildlife
+- Third-person explorer avatar with basic movement animation
+- Keyboard and mobile touch controls, sprinting, stamina and jumping
+- Five collectible ancient relics, quest progress and local-device save data
+- Live minimap showing the player, lake, sanctuary and nearby relics
+- Dynamic day/night lighting and visible stars
 - Responsive interface and pause screen
 
 ## Technology
