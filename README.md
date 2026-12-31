@@ -3,7 +3,7 @@
 A mobile-friendly 3D open-world adventure prototype built with Three.js and vanilla JavaScript.
 
 ## Play online
-The repository includes a GitHub Actions workflow that publishes the site to GitHub Pages whenever changes are pushed to `main`. Once the Pages deployment succeeds, the live URL appears in the workflow run and repository **Settings → Pages**.
+To publish, open repository **Settings → Pages** and set the build source to **GitHub Actions**. The included workflow then publishes the site whenever changes are pushed to `main`. Once a deployment succeeds, GitHub shows the live URL in the workflow run and Pages settings.
 
 ## Play locally
 Serve this folder with a local web server (for example, VS Code Live Server or `python -m http.server`) and open the served URL. JavaScript modules do not run reliably from a direct `file://` URL.
