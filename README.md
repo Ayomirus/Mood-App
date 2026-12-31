@@ -23,6 +23,8 @@ Serve this folder with a local web server (for example, VS Code Live Server or `
 - Third-person explorer avatar with basic movement animation
 - Keyboard and mobile touch controls, sprinting, stamina and jumping
 - Five collectible ancient relics, quest progress and local-device save data
+- Four persistent landmark discoveries (Frontier Camp, Whispering Lake, Moonlit Cavern and Ancient Sanctuary)
+- Exploration XP and a level progression HUD; relics and discoveries award experience
 - Live minimap showing the player, lake, sanctuary and nearby relics
 - Dynamic day/night lighting and visible stars
 - Responsive interface and pause screen
